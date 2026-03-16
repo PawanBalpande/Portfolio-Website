@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pavan Balpande | Developer Portfolio</title>
+  <meta name="description" content="Pavan Balpande — Full-Stack Developer, Android Engineer & Hackathon Winner. Explore my projects, skills, and experience in an immersive 3D portfolio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Share+Tech+Mono&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <!-- Three.js Canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Scanline Overlay -->
+  <div class="scanline-overlay"></div>
+
+  <!-- HUD Corners -->
+  <div class="hud-corner hud-tl"></div>
+  <div class="hud-corner hud-tr"></div>
+  <div class="hud-corner hud-bl"></div>
+  <div class="hud-corner hud-br"></div>
+
+  <!-- Navigation -->
+  <nav id="main-nav">
+    <div class="nav-logo">
+      <span class="logo-bracket">[</span>
+      <span class="logo-text">PB</span>
+      <span class="logo-bracket">]</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero" class="nav-link active" data-section="hero"><span class="nav-index">01</span> HOME</a></li>
+      <li><a href="#about" class="nav-link" data-section="about"><span class="nav-index">02</span> ABOUT</a></li>
+      <li><a href="#skills" class="nav-link" data-section="skills"><span class="nav-index">03</span> SKILLS</a></li>
+      <li><a href="#projects" class="nav-link" data-section="projects"><span class="nav-index">04</span> PROJECTS</a></li>
+      <li><a href="#experience" class="nav-link" data-section="experience"><span class="nav-index">05</span> EXPERIENCE</a></li>
+      <li><a href="#awards" class="nav-link" data-section="awards"><span class="nav-index">06</span> AWARDS</a></li>
+      <li><a href="#contact" class="nav-link" data-section="contact"><span class="nav-index">07</span> CONTACT</a></li>
+    </ul>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+    <ul class="mobile-nav-links">
+      <li><a href="#hero" class="mobile-nav-link" data-section="hero"><span class="nav-index">01</span> HOME</a></li>
+      <li><a href="#about" class="mobile-nav-link" data-section="about"><span class="nav-index">02</span> ABOUT</a></li>
+      <li><a href="#skills" class="mobile-nav-link" data-section="skills"><span class="nav-index">03</span> SKILLS</a></li>
+      <li><a href="#projects" class="mobile-nav-link" data-section="projects"><span class="nav-index">04</span> PROJECTS</a></li>
+      <li><a href="#experience" class="mobile-nav-link" data-section="experience"><span class="nav-index">05</span> EXPERIENCE</a></li>
+      <li><a href="#awards" class="mobile-nav-link" data-section="awards"><span class="nav-index">06</span> AWARDS</a></li>
+      <li><a href="#contact" class="mobile-nav-link" data-section="contact"><span class="nav-index">07</span> CONTACT</a></li>
+    </ul>
+  </div>
+
+  <!-- Main Content -->
+  <main id="content">
+
+    <!-- ===== HERO ===== -->
+    <section id="hero" class="section hero-section">
+      <div class="hero-content">
+        <div class="hero-subtitle glitch-text" data-text="SYSTEM INITIALIZED">SYSTEM INITIALIZED</div>
+        <h1 class="hero-name">
+          <span class="line-reveal">PAVAN</span>
+          <span class="line-reveal">BALPANDE</span>
+        </h1>
+        <div class="hero-tagline">
+          <span class="typing-text"></span><span class="cursor">_</span>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-value" data-count="3">0</span>
+            <span class="stat-label">PROJECTS</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value" data-count="3">0</span>
+            <span class="stat-label">AWARDS</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value" data-count="10">0</span>
+            <span class="stat-label">SKILLS</span>
+          </div>
+        </div>
+        <a href="#about" class="hero-cta">
+          <span class="cta-text">ENTER SYSTEM</span>
+          <span class="cta-arrow">▼</span>
+        </a>
+      </div>
+      <div class="scroll-indicator">
+        <div class="scroll-line"></div>
+        <span>SCROLL</span>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-index">02 //</span>
+          <h2 class="section-title glitch-text" data-text="ABOUT_ME">ABOUT_ME</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="about-grid">
+          <div class="about-card hud-box reveal-element">
+            <div class="about-terminal">
+              <div class="terminal-header">
+                <span class="terminal-dot red"></span>
+                <span class="terminal-dot yellow"></span>
+                <span class="terminal-dot green"></span>
+                <span class="terminal-title">profile.sys</span>
+              </div>
+              <div class="terminal-body">
+                <p><span class="prompt">$</span> <span class="cmd">cat profile.txt</span></p>
+                <p class="output">Graduate Engineer Trainee at LTM, Navi Mumbai. I build backend applications with Java, Spring Boot & REST APIs. I develop Android apps with Kotlin & Flutter, and I explore malware analysis & security.</p>
+                <p><span class="prompt">$</span> <span class="cmd">cat education.txt</span></p>
+                <p class="output">B.Tech — Rashtrasant Tukadoji Maharaj Nagpur University (CGPA: 7.53)</p>
+                <p class="output">Higher Secondary — Saraswati Junior College (92.5%)</p>
+                <p class="output">Secondary — Eklavya Scholars (86%)</p>
+                <p><span class="prompt">$</span> <span class="cmd">cat languages.txt</span></p>
+                <p class="output">Marathi (Native) | Hindi (C2) | English (C2) | German (A1)</p>
+                <p><span class="prompt">$</span> <span class="cursor-blink">_</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="about-info reveal-element">
+            <div class="info-row">
+              <span class="info-key">LOCATION</span>
+              <span class="info-val">Navi Mumbai, India</span>
+            </div>
+            <div class="info-row">
+              <span class="info-key">ROLE</span>
+              <span class="info-val">Graduate Engineer Trainee</span>
+            </div>
+            <div class="info-row">
+              <span class="info-key">EDUCATION</span>
+              <span class="info-val">B.Tech CS — RTMNU</span>
+            </div>
+            <div class="info-row">
+              <span class="info-key">STATUS</span>
+              <span class="info-val status-online"><span class="status-dot"></span> ONLINE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-index">03 //</span>
+          <h2 class="section-title glitch-text" data-text="SKILL_TREE">SKILL_TREE</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card reveal-element" style="--delay: 0.1s">
+            <div class="skill-icon">☕</div>
+            <div class="skill-name">Java / Spring Boot</div>
+            <div class="skill-bar"><div class="skill-fill" data-level="90"></div></div>
+            <div class="skill-level">LVL 90</div>
+          </div>
+          <div class="skill-card reveal-element" style="--delay: 0.2s">
+            <div class="skill-icon">📱</div>
+            <div class="skill-name">Android (Kotlin)</div>
+            <div class="skill-bar"><div class="skill-fill" data-level="85"></div></div>
+            <div class="skill-level">LVL 85</div>
+          </div>
+          <div class="skill-card reveal-element" style="--delay: 0.3s">
+            <div class="skill-icon">🦋</div>
+            <div class="skill-name">Flutter / Dart</div>
+            <div class="skill-bar"><div class="skill-fill" data-level="80"></div></div>
+            <div class="skill-level">LVL 80</div>
+          </div>
+          <div class="skill-card reveal-element" style="--delay: 0.4s">
+            <div class="skill-icon">⚡</div>
+            <div class="skill-name">REST APIs</div>
+            <div class="skill-bar"><div class="skill-fill" data-level="88"></div></div>
+            <div class="skill-level">LVL 88</div>
+          </div>
+          <div class="skill-card reveal-element" style="--delay: 0.5s">
+            <div class="skill-icon">🗄️</div>
+            <div class="skill-name">MySQL / Databases</div>
+            <div class="skill-bar"><div class="skill-fill" data-level="82"></div></div>
+            <div class="skill-level">LVL 82</div>
+          </div>
+          <div class="skill-card reveal-element" style="--delay: 0.6s">
+            <div class="skill-icon">🔧</div>
+            <div class="skill-name">C / C++</div>
+            <div class="skill-bar"><div class="skill-fill" data-level="75"></div></div>
+            <div class="skill-level">LVL 75</div>
+          </div>
+          <div class="skill-card reveal-element" style="--delay: 0.7s">
+            <div class="skill-icon">🛡️</div>
+            <div class="skill-name">Malware Analysis</div>
+            <div class="skill-bar"><div class="skill-fill" data-level="70"></div></div>
+            <div class="skill-level">LVL 70</div>
+          </div>
+          <div class="skill-card reveal-element" style="--delay: 0.8s">
+            <div class="skill-icon">🤖</div>
+            <div class="skill-name">Machine Learning</div>
+            <div class="skill-bar"><div class="skill-fill" data-level="65"></div></div>
+            <div class="skill-level">LVL 65</div>
+          </div>
+          <div class="skill-card reveal-element" style="--delay: 0.9s">
+            <div class="skill-icon">🔀</div>
+            <div class="skill-name">Git / Version Control</div>
+            <div class="skill-bar"><div class="skill-fill" data-level="85"></div></div>
+            <div class="skill-level">LVL 85</div>
+          </div>
+          <div class="skill-card reveal-element" style="--delay: 1.0s">
+            <div class="skill-icon">🐍</div>
+            <div class="skill-name">Python</div>
+            <div class="skill-bar"><div class="skill-fill" data-level="78"></div></div>
+            <div class="skill-level">LVL 78</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-index">04 //</span>
+          <h2 class="section-title glitch-text" data-text="MISSIONS">MISSIONS</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-card hud-box reveal-element">
+            <div class="project-status">MISSION COMPLETE</div>
+            <h3 class="project-name">JalRakshak</h3>
+            <p class="project-desc">Comprehensive Water Management Solution — real-time water system optimization, leak detection, and sustainable resource utilization.</p>
+            <div class="project-tech">
+              <span class="tech-tag">Flutter</span>
+              <span class="tech-tag">Dart</span>
+              <span class="tech-tag">Firebase</span>
+            </div>
+            <div class="project-highlights">
+              <span>📱 10+ modules</span>
+              <span>☁️ Real-time monitoring</span>
+            </div>
+            <div class="project-date">Dec 2023 — Dec 2023</div>
+          </div>
+          <!-- Project 2 -->
+          <div class="project-card hud-box reveal-element">
+            <div class="project-status">MISSION COMPLETE</div>
+            <h3 class="project-name">EVENTLYST</h3>
+            <p class="project-desc">All-inclusive event organization platform — share and register for events effortlessly on one responsive platform.</p>
+            <div class="project-tech">
+              <span class="tech-tag">Flutter</span>
+              <span class="tech-tag">Dart</span>
+              <span class="tech-tag">Firebase</span>
+            </div>
+            <div class="project-highlights">
+              <span>🎯 Event management</span>
+              <span>📱 Cross-platform</span>
+            </div>
+            <div class="project-date">May 2023 — Jun 2023</div>
+          </div>
+          <!-- Project 3 -->
+          <div class="project-card hud-box reveal-element">
+            <div class="project-status">MISSION COMPLETE</div>
+            <h3 class="project-name">CHAT-CONNECT</h3>
+            <p class="project-desc">Online group chatting platform — real-time, multi-user conversations with WebSocket technology.</p>
+            <div class="project-tech">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Socket.IO</span>
+            </div>
+            <div class="project-highlights">
+              <span>💬 Real-time chat</span>
+              <span>🔗 WebSockets</span>
+            </div>
+            <div class="project-date">Aug 2023 — Nov 2023</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section id="experience" class="section">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-index">05 //</span>
+          <h2 class="section-title glitch-text" data-text="EXPERIENCE">EXPERIENCE</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item reveal-element">
+            <div class="timeline-marker">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="timeline-content hud-box">
+              <div class="timeline-date">Dec 2025 — Present</div>
+              <h3 class="timeline-title">Graduate Engineer Trainee</h3>
+              <div class="timeline-company">LTM — Navi Mumbai (MAHAPE), India</div>
+              <p class="timeline-desc">Working with Core Java, JDBC, Spring Boot for backend applications & REST APIs. Building Android apps with Java/Kotlin. Exploring malware analysis with static & dynamic techniques.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal-element">
+            <div class="timeline-marker">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="timeline-content hud-box">
+              <div class="timeline-date">Dec 2021 — Jun 2025</div>
+              <h3 class="timeline-title">B.Tech Computer Science</h3>
+              <div class="timeline-company">Rashtrasant Tukadoji Maharaj Nagpur University</div>
+              <p class="timeline-desc">CGPA: 7.53 — Strong foundation in data structures, algorithms, databases, operating systems, and computer networks.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== AWARDS ===== -->
+    <section id="awards" class="section">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-index">06 //</span>
+          <h2 class="section-title glitch-text" data-text="ACHIEVEMENTS">ACHIEVEMENTS</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="awards-grid">
+          <div class="award-card hud-box reveal-element">
+            <div class="award-icon">🏆</div>
+            <h3 class="award-title">Smart India Hackathon 2023</h3>
+            <div class="award-org">Government of India</div>
+            <p class="award-desc">Won the National Level Hackathon and bagged the first prize of ₹1 Lakh.</p>
+            <div class="award-date">Dec 2023</div>
+          </div>
+          <div class="award-card hud-box reveal-element">
+            <div class="award-icon">🥇</div>
+            <h3 class="award-title">"Innovation R US" Winner</h3>
+            <div class="award-org">IRU</div>
+            <p class="award-desc">Central India's biggest startup and innovation conclave. Awarded in innovation category.</p>
+            <div class="award-date">Jan 2024</div>
+          </div>
+          <div class="award-card hud-box reveal-element">
+            <div class="award-icon">🚀</div>
+            <h3 class="award-title">Flipkart Grid 1.2 Qualifier</h3>
+            <div class="award-org">Flipkart</div>
+            <p class="award-desc">Secured a spot in the subsequent round of a national-scale tech challenge.</p>
+            <div class="award-date">Jul 2023</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-index">07 //</span>
+          <h2 class="section-title glitch-text" data-text="CONTACT">CONTACT</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="contact-content reveal-element">
+          <div class="contact-terminal hud-box">
+            <div class="terminal-header">
+              <span class="terminal-dot red"></span>
+              <span class="terminal-dot yellow"></span>
+              <span class="terminal-dot green"></span>
+              <span class="terminal-title">connect.sys</span>
+            </div>
+            <div class="terminal-body">
+              <p><span class="prompt">$</span> <span class="cmd">initiate_connection --target="Pavan Balpande"</span></p>
+              <p class="output">> Connection channels available:</p>
+              <div class="contact-links">
+                <a href="mailto:pavanbalpande@gmail.com" class="contact-link">
+                  <span class="contact-icon">📧</span>
+                  <span class="contact-label">EMAIL</span>
+                  <span class="contact-value">pavanbalpande@gmail.com</span>
+                </a>
+                <a href="https://github.com/pavanbalpande" target="_blank" class="contact-link">
+                  <span class="contact-icon">💻</span>
+                  <span class="contact-label">GITHUB</span>
+                  <span class="contact-value">github.com/pavanbalpande</span>
+                </a>
+                <a href="https://linkedin.com/in/pavanbalpande" target="_blank" class="contact-link">
+                  <span class="contact-icon">🔗</span>
+                  <span class="contact-label">LINKEDIN</span>
+                  <span class="contact-value">linkedin.com/in/pavanbalpande</span>
+                </a>
+              </div>
+              <p class="output">> Ready to receive transmission...</p>
+              <p><span class="prompt">$</span> <span class="cursor-blink">_</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <span class="footer-text">[ PAVAN BALPANDE © 2026 ] — SYSTEM v1.0</span>
+      <span class="footer-text">BUILT WITH THREE.JS + VITE</span>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
